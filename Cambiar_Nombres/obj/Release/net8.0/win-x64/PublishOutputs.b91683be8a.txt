@@ -1,0 +1,2 @@
+C:\Users\Elvia Mendez\source\repos\Cambiar_Nombres\Cambiar_Nombres\bin\Release\net8.0\win-x64\publish\Cambiar_Nombres.pdb
+C:\Users\Elvia Mendez\source\repos\Cambiar_Nombres\Cambiar_Nombres\bin\Release\net8.0\win-x64\publish\Cambiar_Nombres.exe
